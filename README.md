@@ -85,6 +85,11 @@ provider is one var and one secret, see Configuration.
   already fetched, no network request.
 - **Open Settings, add `https://mcp.cloudflare.com/mcp` and sign in, then ask about your Workers** —
   the server's tools are called as `cloudflare_<tool>` in the next turn.
+- **Open Settings, add Floo as `https://api.getfloo.com/mcp` with your Floo API key (`FLOO_KEY`) as
+  the bearer token, then ask the agent to deploy an app**: Floo builds and runs production web apps
+  with your agent (hosting, Postgres, auth, scheduled jobs and storage), and its tools are called as
+  `Floo_<tool>` in the next turn, for example `Floo_create_app` and `Floo_list_apps`. Docs:
+  https://getfloo.com/docs/guides/mcp
 
 ## 🧭 How it works
 
